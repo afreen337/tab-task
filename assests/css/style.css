@@ -1,0 +1,41 @@
+.tabClass{
+    background-color:black;
+    color: #fff;
+    border-radius: 2px;
+    display: flex;
+    list-style: none;
+    margin:0;
+    padding: 0;
+}
+
+.tabClass li{
+    padding: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    cursor: pointer;
+    width: 25%;
+    transition: all .4s ease-in-out;
+}
+
+/* .tabClass li a:hover,
+.tabClass li a:active,
+.tabClass li a:focus
+{
+    background-color: orange;
+} */
+
+.tabClass li:is(:hover, :active, :focus){
+    background-color: orange;
+}
+.tabClass li.active{
+    background-color: orange;
+}
+
+.tabdescription .card{
+    display: none;
+}
+
+.tabdescription .card.active{
+    display: block;
+}
